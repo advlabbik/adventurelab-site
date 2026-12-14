@@ -426,7 +426,7 @@ export const it: SiteContent = {
       label: 'Chi c’è già',
       title: 'Chi c’è già',
       intro: 'Alcuni dei marchi che hanno scelto la Bike Adventure Series, quasi tutti arrivati da soli. Nel bikepacking chi conosce il settore ci cerca.',
-      names: ['Vittoria', 'Abus', 'Northwave', 'Selle San Marco', 'Enervit', 'Ride with GPS', 'RH+', 'Sportler'],
+      names: ['Vittoria', 'Abus', 'Selle San Marco', 'Enervit', 'Ride with GPS', 'RH+', 'Sportler'],
     },
     form: {
       label: 'Candidatura',

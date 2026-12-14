@@ -10,7 +10,7 @@ interface Props { n: number; label: string; title: string; intro: string; names:
 const { n, label, title, intro, names } = Astro.props;
 const files = import.meta.glob<{ default: ImageMetadata }>('../../assets/sponsors/*.{webp,png,jpg}', { eager: true });
 const fileFor: Record<string, string> = {
-  Vittoria: 'vittoria', Abus: 'abus', Northwave: 'northwave', 'Selle San Marco': 'selle-san-marco',
+  Vittoria: 'vittoria', Abus: 'abus', 'Selle San Marco': 'selle-san-marco',
   Enervit: 'enervit', 'Ride with GPS': 'ride-with-gps', 'RH+': 'rh-plus', Sportler: 'sportler-bike',
 };
 const logo = (name: string) => {

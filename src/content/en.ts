@@ -419,7 +419,7 @@ export const en: SiteContent = {
       label: 'Already on board',
       title: 'Already on board',
       intro: 'Some of the brands that have chosen the Bike Adventure Series, almost all of them came to us on their own. In bikepacking, people who know the field find us.',
-      names: ['Vittoria', 'Abus', 'Northwave', 'Selle San Marco', 'Enervit', 'Ride with GPS', 'RH+', 'Sportler'],
+      names: ['Vittoria', 'Abus', 'Selle San Marco', 'Enervit', 'Ride with GPS', 'RH+', 'Sportler'],
     },
     form: {
       label: 'Application',
